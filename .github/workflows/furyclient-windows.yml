@@ -2,6 +2,9 @@ name: FuryClient Windows Build
 
 on:
   workflow_dispatch:
+  push:
+    tags:
+      - 'furyclient-v*'
 
 permissions:
   contents: write
@@ -36,6 +39,8 @@ jobs:
         run: ./agent/gradlew -p agent shadowJar
 
       - name: Build launcher
+        env:
+          LODESTONE_REQUIRE_AGENT: '1'
         run: cargo build --release -p lodestone_launcher
 
       - name: Prepare public download
@@ -60,7 +65,7 @@ jobs:
           tag_name: ${{ steps.version.outputs.tag }}
           name: FuryClient ${{ steps.version.outputs.version }} (Windows)
           body: |
-            FuryClient Windows x64 build.
+            FuryClient Windows x64 build (v${{ steps.version.outputs.version }}).\n\nIncludes the FuryClient activity agent. The executable is unsigned; Windows may show SmartScreen.
 
             Download **FuryClient.exe** for the standalone launcher executable, or **FuryClient-windows-x64.zip** for the ZIP package.
             This build is generated automatically from the FuryClient source repository.
