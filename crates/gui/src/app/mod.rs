@@ -357,7 +357,7 @@ impl Default for LodestoneLauncher {
 }
 
 impl LodestoneLauncher {
-    pub const TITLE: &'static str = "Lodestone Launcher";
+    pub const TITLE: &'static str = "FURY CLIENT";
     /// The release major and minor versions.
     /// Ex: `0.0.0`
     pub const VERSION: &'static str = env!("CARGO_PKG_VERSION");
