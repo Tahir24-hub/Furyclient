@@ -42,7 +42,7 @@ impl LodestoneLauncher {
             LoginMessage::DeviceCodeStarted(generation, Ok(start)) if generation == self.auth_generation => {
                 let user_code = start.user_code.clone();
                 let verification_uri = start.verification_uri.clone();
-                info!("Device code ready: {user_code} at {verification_uri}");
+                info!("Microsoft device-code sign-in started at {verification_uri}; the one-time code is intentionally omitted from logs");
                 self.login.update(LoginMessage::CodeReady { user_code, verification_uri });
                 let auth = self.auth.clone();
                 Task::perform(
