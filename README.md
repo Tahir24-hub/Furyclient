@@ -120,7 +120,7 @@
 - **Friends** — See who's online, what they're playing, and join along.
 - **World Management** — Browse, back up, and manage your saves.
 - **Download Manager** — Track every mod, modpack, and loader download in one place.
-- **Microsoft Authentication** — Secure OAuth2 login via Microsoft, with offline and demo mode options.
+- **Microsoft Authentication** — Microsoft device-code OAuth sign-in, with offline and demo mode options.\n\n> **Security note:** The current implementation stores Microsoft refresh tokens in the local launcher credentials file rather than the Windows Credential Manager. Do not use this build on a shared or untrusted Windows account. OS-keyring storage should be completed before presenting this build as security-hardened.
 - **Instance Import/Export** — Import from `.zip`, `.mrpack`, `.mcpack`, CurseForge URLs, or backup archives.
 - **Auto Java Detection** — Automatically detects and matches the correct Java version for each instance.
 - **Cross-Platform** — Native performance on Windows, macOS, and Linux.
