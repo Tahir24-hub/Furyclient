@@ -16,7 +16,7 @@ fn built_in_defaults_match_the_reference() {
     assert_eq!(defaults.java, JavaChoice::Follow);
     assert_eq!(defaults.memory_mb, DEFAULT_MEMORY_MB);
     assert_eq!(defaults.collector, Collector::G1);
-    assert_eq!(defaults.resolution, Resolution { width: 1600, height: 900 });
+    assert_eq!(defaults.resolution, Resolution { width: 1920, height: 1080 });
     assert_eq!(defaults.launch_mode, LaunchMode::Windowed);
     assert!(defaults.jvm_args.is_empty());
     assert!(!defaults.skip_integrity);
