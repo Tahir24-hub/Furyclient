@@ -28,7 +28,7 @@ fn generate_icon() {
     {
         let mut res = winres::WindowsResource::new();
         res.set_icon("../../res/icon/icon.ico");
-        res.set("ProductName", "Lodestone Minecraft Launcher");
+        res.set("ProductName", "FuryClient");
         res.compile().expect("Failed to compile resource");
     }
 }

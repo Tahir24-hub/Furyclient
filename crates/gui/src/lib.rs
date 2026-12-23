@@ -39,7 +39,7 @@ pub fn run() -> Result<()> {
     if let Some(portable) = app::portable::launch() {
         info!("Starting the portable launcher for {}", portable.manifest.name);
     }
-    info!("Starting Lodestone Launcher v{}#{}", LodestoneLauncher::VERSION, LodestoneLauncher::BUILD);
+    info!("Starting FuryClient v{}#{}", LodestoneLauncher::VERSION, LodestoneLauncher::BUILD);
     if let Some(root) = app::paths::development_root() {
         info!("Development run: the launcher keeps its files under {}", root.display());
     }

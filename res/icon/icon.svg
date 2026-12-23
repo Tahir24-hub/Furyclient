@@ -1,24 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
-  
-  <path d="M6 2 H26 L30 6 V26 L26 30 H6 L2 26 V6 Z" fill="none" stroke="#22ff84" stroke-width="2" stroke-linejoin="round"></path>
-
-  
-  <circle cx="16" cy="16" r="8.5" stroke="#22ff84" stroke-width="1.4" stroke-opacity="0.45" fill="none"></circle>
-
-  
-  <rect x="15.25" y="5.5" width="1.5" height="2" fill="#22ff84"></rect>
-  <rect x="24.5" y="15.25" width="2" height="1.5" fill="#22ff84" fill-opacity="0.55"></rect>
-  <rect x="15.25" y="24.5" width="1.5" height="2" fill="#22ff84" fill-opacity="0.55"></rect>
-  <rect x="5.5" y="15.25" width="2" height="1.5" fill="#22ff84" fill-opacity="0.55"></rect>
-
-  
-  
-  <path d="M16 16 L22.5 9.5 L20 16 Z" fill="#22ff84"></path>
-  
-  <path d="M16 16 L9.5 22.5 L12 16 Z" fill="#22ff84" fill-opacity="0.35"></path>
-
-  
-  <circle cx="16" cy="16" r="1.6" fill="#08090a" stroke="#22ff84" stroke-width="1"></circle>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9BFFFF"/><stop offset=".42" stop-color="#00DFFF"/><stop offset="1" stop-color="#087BFF"/>
+    </linearGradient>
+    <radialGradient id="bg"><stop offset="0" stop-color="#082C57"/><stop offset="1" stop-color="#050A18"/></radialGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="9" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect x="12" y="12" width="488" height="488" rx="104" fill="url(#bg)" stroke="#00DFFF" stroke-width="9"/>
+  <path d="M143 144 177 83 225 125 256 54 288 125 336 83 369 144 256 177Z" fill="url(#cyan)" stroke="#B7FFFF" stroke-width="5" stroke-linejoin="round" filter="url(#glow)"/>
+  <path d="M137 185H385L357 250H226L211 294H337L310 360H187L155 438H82L155 265Z" fill="url(#cyan)" stroke="#087BFF" stroke-width="10" stroke-linejoin="round" filter="url(#glow)"/>
 </svg>
