@@ -24,11 +24,15 @@ fn generate_build_number() {
 }
 
 fn generate_icon() {
+    println!("cargo:rerun-if-changed=../../res/icon/icon.ico");
     #[cfg(windows)]
     {
         let mut res = winres::WindowsResource::new();
         res.set_icon("../../res/icon/icon.ico");
         res.set("ProductName", "FuryClient");
+        res.set("FileDescription", "FuryClient Minecraft Launcher");
+        res.set("InternalName", "FuryClient");
+        res.set("OriginalFilename", "FuryClient.exe");
         res.compile().expect("Failed to compile resource");
     }
 }
