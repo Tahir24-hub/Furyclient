@@ -31,7 +31,7 @@ use crate::app::paths::LauncherPaths;
 use crate::app::{AZURE_CLIENT_ID, Account, LodestoneLauncher};
 
 /// The brand the game reports itself under.
-const LAUNCHER_NAME: &str = "Lodestone Launcher";
+const LAUNCHER_NAME: &str = "FuryClient";
 
 /// How close to expiry, in seconds, a Microsoft session is refreshed before a launch.
 const REFRESH_WITHIN: u64 = 300;
