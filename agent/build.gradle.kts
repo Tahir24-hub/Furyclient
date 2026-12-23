@@ -68,7 +68,7 @@ tasks.shadowJar {
             "Agent-Class" to "com.lodestonelauncher.agent.Agent",
             "Can-Retransform-Classes" to "true",
             "Can-Redefine-Classes" to "true",
-            "Implementation-Title" to "Lodestone activity agent",
+            "Implementation-Title" to "FuryClient activity agent",
             "Implementation-Version" to project.version,
         )
     }
