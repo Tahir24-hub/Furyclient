@@ -69,7 +69,7 @@ pub struct Resolution {
 
 impl Default for Resolution {
     fn default() -> Self {
-        Self { width: 1920, height: 1080 }
+        Self { width: 1600, height: 900 }
     }
 }
 
