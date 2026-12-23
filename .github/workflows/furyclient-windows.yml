@@ -69,7 +69,7 @@ jobs:
 
             Download **FuryClient.exe** for the standalone launcher executable, or **FuryClient-windows-x64.zip** for the ZIP package.
             This build is generated automatically from the FuryClient source repository.
-          prerelease: true
+          prerelease: false
           files: |
             dist/FuryClient.exe
             dist/FuryClient-windows-x64.zip
