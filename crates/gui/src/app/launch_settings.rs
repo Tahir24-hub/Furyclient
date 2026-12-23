@@ -55,8 +55,8 @@ impl Collector {
 #[derive(Debug, Clone, Copy, Default, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(rename_all = "snake_case")]
 pub enum LaunchMode {
-    #[default]
     Windowed,
+    #[default]
     Fullscreen,
 }
 
@@ -69,7 +69,7 @@ pub struct Resolution {
 
 impl Default for Resolution {
     fn default() -> Self {
-        Self { width: 1600, height: 900 }
+        Self { width: 1920, height: 1080 }
     }
 }
 
