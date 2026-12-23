@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="res/icon/icon.svg" alt="Lodestone Logo" width="80" />
+  <img src="res/icon/icon.svg" alt="FuryClient Logo" width="80" />
 </p>
 
-<h1 align="center">Lodestone Minecraft Launcher</h1>
+<h1 align="center">FuryClient Minecraft Launcher</h1>
 
 <p align="center">
   A modern, cross-platform Minecraft launcher built entirely in Rust.
@@ -104,7 +104,7 @@
 
 <p align="center">
   <img src="res/reference-images/21-website.png" alt="Website" width="720" />
-  <br /><em>The Lodestone website — the launcher is free; Sync is optional.</em>
+  <br /><em>The FuryClient website — the launcher is free; Sync is optional.</em>
 </p>
 
 ---
@@ -130,7 +130,7 @@
 
 ## Architecture
 
-Lodestone is a pure-Rust Cargo workspace — the UI included. There is no JavaScript anywhere; the desktop interface is built with [iced](https://github.com/iced-rs/iced).
+FuryClient is a pure-Rust Cargo workspace — the UI included. There is no JavaScript anywhere; the desktop interface is built with [iced](https://github.com/iced-rs/iced).
 
 | Crate | Directory | Description |
 |-------|-----------|-------------|
@@ -155,7 +155,7 @@ Each platform crate speaks its own API behind a consistent surface, and each loa
 
 ## Status
 
-Lodestone is in early development. The workspace is scaffolded and each crate's README documents what it will handle — implementation is underway.
+FuryClient is in early development. The workspace is scaffolded and each crate's README documents what it will handle — implementation is underway.
 
 ---
 
@@ -168,24 +168,24 @@ Lodestone is in early development. The workspace is scaffolded and each crate's 
 
 ### Install
 
-Every release on the [Releases page](https://github.com/Drew-Chase/lodestone-minecraft-launcher/releases) has an installer for each system.
+Every release on the [Releases page](https://github.com/Drew-Chase/Furyclient/releases) has an installer for each system.
 
-- **Windows:** run `Lodestone-vX.Y.Z-setup.exe`. It installs to `Program Files\Lodestone` and asks for administrator rights. SmartScreen may warn about the unsigned installer; choose **More info**, then **Run anyway**. The `-windows-x64.zip` runs without installing.
-- **macOS:** open `Lodestone-vX.Y.Z-macos-universal.dmg` and drag Lodestone to Applications. The build is not signed yet, so the first launch needs a right-click, then **Open**.
+- **Windows:** run `FuryClient-vX.Y.Z-setup.exe`. It installs to `Program Files\FuryClient` and asks for administrator rights. SmartScreen may warn about the unsigned installer; choose **More info**, then **Run anyway**. The `-windows-x64.zip` runs without installing.
+- **macOS:** open `FuryClient-vX.Y.Z-macos-universal.dmg` and drag FuryClient to Applications. The build is not signed yet, so the first launch needs a right-click, then **Open**.
 - **Linux (x86_64):** run the installer, which puts `lodestone_launcher` in `~/.local/bin`:
 
 ```bash
-curl -fsSL https://github.com/Drew-Chase/lodestone-minecraft-launcher/releases/latest/download/installer.sh | sh
+curl -fsSL https://github.com/Drew-Chase/Furyclient/releases/latest/download/installer.sh | sh
 ```
 
-The launcher checks for a newer release when it starts, and every half hour after that. Where it can install an update itself, the release downloads in the background when **Auto-update Lodestone** is on, and the update button installs it when you press it. That covers an installed Windows build (the setup runs after the administrator prompt), a Linux build in a folder you can write to, and a macOS app in a folder you can write to, such as Applications for an administrator. Every file is checked against the release's `SHA256SUMS.txt` before it is used. Any other build shows the update button, which opens the release page.
+The launcher checks for a newer release when it starts, and every half hour after that. Where it can install an update itself, the release downloads in the background when **Auto-update FuryClient** is on, and the update button installs it when you press it. That covers an installed Windows build (the setup runs after the administrator prompt), a Linux build in a folder you can write to, and a macOS app in a folder you can write to, such as Applications for an administrator. Every file is checked against the release's `SHA256SUMS.txt` before it is used. Any other build shows the update button, which opens the release page.
 
 ### Build
 
 ```bash
 # Clone the repository
-git clone https://github.com/drew-chase/lodestone-minecraft-launcher.git
-cd lodestone-minecraft-launcher
+git clone https://github.com/drew-chase/Furyclient.git
+cd Furyclient
 
 # Build the workspace
 cargo build --release
@@ -194,7 +194,7 @@ cargo build --release
 just --list
 ```
 
-On macOS, `just dmg` builds `Lodestone.app` and a disk image into `dist/`.
+On macOS, `just dmg` builds `FuryClient.app` and a disk image into `dist/`.
 
 ---
 
